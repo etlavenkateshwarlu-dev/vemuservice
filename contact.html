@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - VemuService</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div style="display: flex; align-items: center; gap: 20px;">
+                <a href="index.html" class="logo">VemuService</a>
+                <div class="location-selector">
+                    <span>📍 Mumbai</span>
+                    <small>▼</small>
+                </div>
+            </div>
+            <div class="mobile-menu-btn">☰</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" style="color: var(--color-primary);">Contact</a></li>
+                <li><a href="#" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.9rem;">Login / Sign
+                        Up</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 60px 0; background: var(--color-bg-light);">
+        <div class="container">
+            <h1>Contact Us</h1>
+            <p>We are here to help you.</p>
+        </div>
+    </section>
+
+    <!-- Contact Form & Info -->
+    <section style="padding: 60px 0;">
+        <div class="container">
+            <div style="display: flex; flex-wrap: wrap; gap: 40px; max-width: 900px; margin: 0 auto;">
+
+                <!-- Info -->
+                <div style="flex: 1; min-width: 300px;">
+                    <h2 style="margin-bottom: 20px;">Get in Touch</h2>
+                    <p style="margin-bottom: 30px; color: #666;">
+                        Have questions about our services or need support? Fill out the form or reach us via email or
+                        phone.
+                    </p>
+
+                    <div style="margin-bottom: 20px;">
+                        <strong>📍 Address</strong>
+                        <p style="color: #666;">123 Service Road, Tech Park,<br>Mumbai, Maharashtra 400001</p>
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <strong>📧 Email</strong>
+                        <p style="color: #666;">support@vemuservice.com</p>
+                    </div>
+
+                    <div style="margin-bottom: 20px;">
+                        <strong>📞 Phone</strong>
+                        <p style="color: #666;">+91 98765 43210</p>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div
+                    style="flex: 1; min-width: 300px; background: #fff; padding: 30px; border: 1px solid #e0e0e0; border-radius: 8px; box-shadow: var(--shadow-card);">
+                    <form onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent.');">
+                        <div style="margin-bottom: 20px;">
+                            <label style="display: block; margin-bottom: 8px; font-weight: 500;">Name</label>
+                            <input type="text" placeholder="Your Name"
+                                style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
+                        </div>
+                        <div style="margin-bottom: 20px;">
+                            <label style="display: block; margin-bottom: 8px; font-weight: 500;">Email</label>
+                            <input type="email" placeholder="Your Email"
+                                style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px;">
+                        </div>
+                        <div style="margin-bottom: 20px;">
+                            <label style="display: block; margin-bottom: 8px; font-weight: 500;">Message</label>
+                            <textarea rows="4" placeholder="How can we help?"
+                                style="width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#" class="logo" style="color: white; margin-bottom: 20px; display: block;">VemuService</a>
+                    <p style="color: #999; line-height: 1.6;">Your trusted partner for Home Services. We ensure quality,
+                        safety, and reliability.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>For Customers</h4>
+                    <ul>
+                        <li><a href="#">UC Reviews</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div style="display: flex; gap: 10px;">
+                        <span style="background: #333; padding: 8px; border-radius: 50%;">FB</span>
+                        <span style="background: #333; padding: 8px; border-radius: 50%;">IN</span>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2025 VemuService. All basic rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
